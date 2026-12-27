@@ -6,25 +6,90 @@ An AI skill for the Pashto you hear in everyday conversations around Peshawar, P
 > *Sanga chal de?*  
 > How’s it going?
 
+## Install Kena Mara
+
+Choose one method for the app you use.
+
+| Where you chat | Start here |
+|---|---|
+| Any chat or voice assistant | [Copy the prompt](#use-it-without-installing-anything) |
+| ChatGPT | [ChatGPT Skills](#chatgpt) |
+| Gemini web app | [Gemini Skills](#gemini) |
+| Claude web or desktop app | [Claude plugins](#claude) |
+| Codex, Claude Code, Cursor, Gemini CLI, GitHub Copilot or OpenCode | [Install with Skills.sh](#install-with-skillssh) |
+
+### Use it without installing anything
+
+1. Open the [plain-text voice prompt](https://raw.githubusercontent.com/SalmanKarkhano/kena-mara/main/Kena-Mara-Voice-Prompt.txt) and copy all the text.
+2. Paste it as the first message in a new chat. For a custom agent, paste it into the agent’s instructions and save.
+3. Ask your question in that chat or start voice mode if available. For a quick test, say **څنګه چل دے؟**
+
+This works as a one-chat option for assistants such as Grok, DeepSeek and Meta AI that accept instructions in a message. It also works if you don’t see a Skills menu. The short prompt covers the speaking style. The full skill includes the phrase bank and sources.
+
+### ChatGPT
+
+1. If someone shared Kena Mara with your workspace, go to **Plugins → Skills → Shared with me** or your workspace’s shared tab. Open the skill’s **⋯** menu and select **Install**. Skip the upload.
+2. Otherwise, [download the repository ZIP](https://github.com/SalmanKarkhano/kena-mara/archive/refs/heads/main.zip). In [ChatGPT](https://chatgpt.com/), choose **Plugins → Skills → Add → Upload from your computer**. Select the ZIP and follow the review prompts.
+3. In a new chat, ask **Use Kena Mara for this conversation. Reply in everyday Peshawari Pashto.** For voice, start speaking in the same chat.
+
+[ChatGPT Skills guide](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)
+
+### Gemini
+
+1. If you received a shared Gemini skill, open the invitation and select **Add skill**. Otherwise, [download the ZIP](https://github.com/SalmanKarkhano/kena-mara/archive/refs/heads/main.zip) and extract it.
+2. On a computer, open [Gemini](https://gemini.google.com/) → **Customize → Skills → Create → Upload**. Choose the extracted folder that directly contains `SKILL.md` and `references/`. Select **Upload**, review it and select **Create**.
+3. In a chat, type `/` or `@` and choose **kena-mara**. If you added a shared skill in step 1, go straight to this step.
+
+[Gemini Skills guide](https://support.google.com/gemini/answer/17094296?hl=en)
+
+### Claude
+
+1. [Download the ZIP](https://github.com/SalmanKarkhano/kena-mara/archive/refs/heads/main.zip). Extract it, rename the folder containing `SKILL.md` to `kena-mara`, then compress that folder as `kena-mara.zip`. Check that the archive opens to `kena-mara/SKILL.md` with a single folder level above the file.
+2. In [Claude Plugins](https://claude.ai/plugins), select **Add → Upload plugin** and choose the ZIP. In the older layout, use **Customize → Skills → + → Create skill → Upload a skill**.
+3. Enable Kena Mara and ask Claude to use it in a new chat. If uploads are missing, check **Settings → Capabilities** for code execution and file creation, or check with your workspace admin.
+
+[Claude Skills guide](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
+
 ## Install with Skills.sh
 
-Run this command in your terminal and follow the prompts to select your agent.
+For coding agents, open PowerShell or a terminal in your project folder. Install [Node.js](https://nodejs.org/) if `npx` is unavailable. Run the command below and select your agent when prompted.
 
 ```sh
 npx skills add SalmanKarkhano/kena-mara
 ```
 
-## Other ways to use Kena Mara
+To target a specific agent, run just its row instead. These commands install into the current project. Add `-g` for a personal installation across projects.
 
-**For a chat or voice assistant**, open [Kena-Mara-Voice-Prompt.txt](Kena-Mara-Voice-Prompt.txt) and paste the text into the assistant’s instructions.
+| Agent | Command |
+|---|---|
+| Codex | `npx skills add SalmanKarkhano/kena-mara -a codex` |
+| Claude Code | `npx skills add SalmanKarkhano/kena-mara -a claude-code` |
+| Cursor | `npx skills add SalmanKarkhano/kena-mara -a cursor` |
+| Gemini CLI | `npx skills add SalmanKarkhano/kena-mara -a gemini-cli` |
+| GitHub Copilot | `npx skills add SalmanKarkhano/kena-mara -a github-copilot` |
+| OpenCode | `npx skills add SalmanKarkhano/kena-mara -a opencode` |
 
-**For an agent that loads skills**, download or clone this repository. Put the whole `kena-mara` folder in the agent’s skills directory with [SKILL.md](SKILL.md) at the top of that folder. Keep the references alongside it. If your agent supports only a single instruction file, give it `SKILL.md` directly.
+Open a new agent session in that project. The terminal commands target coding tools. For ChatGPT, Claude or Gemini in a browser, use the app instructions above.
+
+[Skills CLI documentation](https://github.com/vercel-labs/skills)
+
+### Manual installation
+
+If your agent reads skill folders, clone this repository into its skills directory. Keep [SKILL.md](SKILL.md) and the `references/` folder together.
 
 ```sh
 git clone https://github.com/SalmanKarkhano/kena-mara.git
 ```
 
-Try asking the agent to “Use kena-mara and explain a phone backup to my uncle in one sentence” or “Write a Roman Pashto message asking a friend where he is in Peshawar.”
+## Test the skill
+
+Try this in a fresh session after installation, or in the chat where you pasted the prompt.
+
+> Use Kena Mara. Ask a close friend how much this battery costs in Roman Pashto. Give me just the question.
+
+A natural reply is **Da battery pa so da?** Then ask for the same question in Pashto script. You should get something like **دا بیټرۍ په څو ده؟**
+
+If you get a formal explanation instead, check that the skill is enabled and select it explicitly. If you use a voice assistant, pronunciation also depends on the voice model.
 
 ## How it sounds
 
