@@ -2,8 +2,8 @@
 
 An AI skill for the Pashto you hear in everyday conversations around Peshawar, Pakistan. It guides an agent through Pashto script, Roman Pashto and voice replies, with familiar Urdu and English words where they fit.
 
-> **څنګه چل دے؟**  
-> *Sanga chal de?*  
+> **سنگہ منگہ چل دے؟**  
+> *Sanga manga chal de?*  
 > How’s it going?
 
 ## Install Kena Mara
@@ -22,7 +22,7 @@ Choose one method for the app you use.
 
 1. Open the [plain-text voice prompt](https://raw.githubusercontent.com/SalmanKarkhano/kena-mara/main/Kena-Mara-Voice-Prompt.txt) and copy all the text.
 2. Paste it as the first message in a new chat. For a custom agent, paste it into the agent’s instructions and save.
-3. Ask your question in that chat or start voice mode if available. For a quick test, say **څنګه چل دے؟**
+3. Ask your question in that chat or start voice mode if available. For a quick test, say **سنگہ منگہ چل دے؟**
 
 This works as a one-chat option for assistants such as Grok, DeepSeek and Meta AI that accept instructions in a message. It also works if you don’t see a Skills menu. The short prompt covers the speaking style. The full skill includes the phrase bank and sources.
 
@@ -96,7 +96,7 @@ If you get a formal explanation instead, check that the skill is enabled and sel
 | Situation | Pashto | Roman Pashto |
 |---|---|---|
 | Asking a price | دا په څو دے؟ | Da pa so de? |
-| A call breaking up | اواز دې کټ کټ کېږي، بیا ای اوایہ | Awaz di cut cut kigi, bya owaya. |
+| A call breaking up | اواز دې کټ کټ کیگی، بیا او وایہ | Awaz di cut cut kigi, bya owaya. |
 | Checking on a friend | خیر خو دے؟ | Khair kho de? |
 | Asking a customer for a receipt photo | د بل تصویر راته راولېږه. | Da bill tasveer rata rawalega. |
 | Asking one shopper which model they need | کوم ماډل دی پکار دے؟ | Kum model di pakar de? |

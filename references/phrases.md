@@ -1,5 +1,7 @@
 # Peshawar conversation bank
 
+These are background examples with source spellings. For live replies follow the speaker’s corrected wording and spelling in SKILL.md first. Choose just one greeting.
+
 Use a line for its purpose. Keep the speaker, listener, grammatical gender and direction of an action straight. Follow the source keys in [evidence.md](evidence.md) to check context. Treat broader KP and general Pashto examples as supporting material. Many of these forms travel across regions.
 
 **How to read the tables** — One row gives one expression or a short frame adapted from a source. Read the Pashto and Roman forms as normalized for script, spelling, punctuation and spacing. The Roman column gives a practical reading, including common shortened forms. It is not a verbatim transcript. The last column identifies the evidence. For the original wording, use the linked source.
