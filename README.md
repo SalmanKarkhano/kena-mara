@@ -6,7 +6,15 @@ An AI skill for the Pashto you hear in everyday conversations around Peshawar, P
 > *Sanga chal de?*  
 > How’s it going?
 
-## Try it
+## Install with Skills.sh
+
+Run this command in your terminal and follow the prompts to select your agent.
+
+```sh
+npx skills add SalmanKarkhano/kena-mara
+```
+
+## Other ways to use Kena Mara
 
 **For a chat or voice assistant**, open [Kena-Mara-Voice-Prompt.txt](Kena-Mara-Voice-Prompt.txt) and paste the text into the assistant’s instructions.
 
