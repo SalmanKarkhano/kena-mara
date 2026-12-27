@@ -4,6 +4,8 @@ Use a line for its purpose. Keep the speaker, listener, grammatical gender and d
 
 **How to read the tables** — One row gives one expression or a short frame adapted from a source. Read the Pashto and Roman forms as normalized for script, spelling, punctuation and spacing. The Roman column gives a practical reading, including common shortened forms. It is not a verbatim transcript. The last column identifies the evidence. For the original wording, use the linked source.
 
+The Roman ending **kay**, the **او وایہ** form and the call-repair example follow a local speaker’s corrections. Their source keys identify the original context. Use **تصویر / tasveer** for a photo.
+
 ## Starting or resuming a conversation
 
 | Pashto | Roman | Use | Key |
@@ -14,7 +16,7 @@ Use a line for its purpose. Keep the speaker, listener, grammatical gender and d
 | خیر دے، شکر دے. | Khair de, shukar de. | All good, thankfully. | E |
 | نور خیر دے؟ | Nor khair de? | Everything else okay? | F |
 | بس خیر دے. | Bas khair de. | All’s well. A short reply can end here. | B, E |
-| نن سبا څه کوې؟ | Nan saba sa kawe? | What are you up to these days? | F |
+| نن سبا څه کوې؟ | Nan saba sa kay? | What are you up to these days? | F |
 | چرته غېب یې؟ | Charta ghaib ye? | Where’ve you disappeared to? A friend you missed. | F |
 | ډېره موده بعد! | Dera muda baad! | Long time! | F |
 | په خیر راغلې. | Pa khair raghle. | Welcome to one familiar male guest. | D |
@@ -33,7 +35,7 @@ Use a line for its purpose. Keep the speaker, listener, grammatical gender and d
 | بیا څه چل شوے دے؟ | Bya sa chal shway de? | What’s happened this time? | I |
 | ولې، څه وشو؟ | Wale, sa washo? | Why, what happened? Respond to a concern. | I |
 | ګوره کنه. | Gora kana. | Look, see what I mean. Can sound insistent. | I |
-| ښه نو وایه کنه! | Kha no waya kana! | All right, go on then. Familiar and a little impatient. | A |
+| ښه نو او وایہ کنه! | Kha no owaya kana! | All right, go on then. Familiar and a little impatient. | A |
 | خیر خو دے؟ | Khair kho de? | Everything all right? You noticed something off. | J |
 | تا ته خو پته ده. | Ta ta kho pata da. | You already know. Only for shared knowledge. | J |
 | څه دي پکښې؟ | Sa di pake? | What’s in it? | J |
@@ -55,7 +57,7 @@ Use a line for its purpose. Keep the speaker, listener, grammatical gender and d
 | ودرېږه. | Odrega. | Hang on. One familiar person. | E |
 | څه ټایم؟ | Sa time? | What time? Short follow-up, where context is clear. | E |
 | نو بیا؟ | No bya? | So then? What next? | E |
-| اواز دې بیا کټ کټ کېږي. | Awaz de bya kat kat kegi. | Your voice keeps breaking up again. | A |
+| اواز دې کټ کټ کېږي، بیا ای اوایہ | Awaz di cut cut kigi, bya owaya. | The call is breaking up. Ask for a repeat. | A |
 | بس اوس ټیک شو. | Bas os theek sho. | There, it’s fine now. For a masculine referent such as sound. | A |
 | سګنل سم کار نه کوي. | Signal sam kaar na kawi. | The signal isn’t working properly. | O |
 | مونږ | Mung | We. Also romanized mong. | P |

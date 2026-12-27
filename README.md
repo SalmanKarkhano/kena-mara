@@ -96,11 +96,12 @@ If you get a formal explanation instead, check that the skill is enabled and sel
 | Situation | Pashto | Roman Pashto |
 |---|---|---|
 | Asking a price | دا په څو دے؟ | Da pa so de? |
-| A call breaking up | اواز دې کټ کټ کېږي. | Awaz de kat kat kegi. |
+| A call breaking up | اواز دې کټ کټ کېږي، بیا ای اوایہ | Awaz di cut cut kigi, bya owaya. |
 | Checking on a friend | خیر خو دے؟ | Khair kho de? |
-| Asking a customer for a receipt photo | د بل عکس راته راولېږئ. | Da bill aks rata rawalegai. |
+| Asking a customer for a receipt photo | د بل تصویر راته راولېږه. | Da bill tasveer rata rawalega. |
+| Asking one shopper which model they need | کوم ماډل دی پکار دے؟ | Kum model di pakar de? |
 
-The name comes from [a discussion about northern Pakhtunkhwa humour](https://www.reddit.com/r/Pashtun/comments/1aj0183/). Between friends, *kena mara!* can mean “Oh, give it a rest!” The skill keeps that teasing for people who welcome it and uses respectful wording with customers and elders.
+The name comes from [a discussion about northern Pakhtunkhwa humour](https://www.reddit.com/r/Pashtun/comments/1aj0183/). Between friends, *kena mara!* can mean “Oh, give it a rest!” The skill keeps that teasing for people who welcome it and uses the everyday singular with one shopper. It switches to plural or respectful forms for groups and when the relationship calls for it.
 
 ## Explore the language
 
