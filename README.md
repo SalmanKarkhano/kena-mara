@@ -24,7 +24,7 @@ Choose one method for the app you use.
 2. Paste it as the first message in a new chat. For a custom agent, paste it into the agent’s instructions and save.
 3. Ask your question in that chat or start voice mode if available. For a quick test, say **سنگہ منگہ چل دے؟**
 
-This works as a one-chat option for assistants such as Grok, DeepSeek and Meta AI that accept instructions in a message. It also works if you don’t see a Skills menu. The short prompt covers the speaking style. The full skill includes the phrase bank and sources.
+This works as a one-chat option for assistants such as Grok, DeepSeek and Meta AI that accept instructions in a message. It also works if you don’t see a Skills menu. The short prompt covers the speaking style. The full skill includes the phrase bank, everyday conversation examples, voice cues, linguistic sources and 100 dialect regression cases for future reviews. The regression cases are a test plan, not a claim of measured voice accuracy.
 
 ### ChatGPT
 
