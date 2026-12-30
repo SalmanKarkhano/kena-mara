@@ -24,7 +24,7 @@ Choose one method for the app you use.
 2. Paste it as the first message in a new chat. For a custom agent, paste it into the agent’s instructions and save.
 3. Ask your question in that chat or start voice mode if available. For a quick test, say **سنگہ منگہ چل دے؟**
 
-This works as a one-chat option for assistants such as Grok, DeepSeek and Meta AI that accept instructions in a message. It also works if you don’t see a Skills menu. The short prompt covers the speaking style. The full skill includes the phrase bank, everyday conversation examples, voice cues, linguistic sources and 147 dialect regression cases for future reviews. The regression cases are a test plan, not a claim of measured voice accuracy.
+This works as a one-chat option for assistants such as Grok, DeepSeek and Meta AI that accept instructions in a message. It also works if you don’t see a Skills menu. The short prompt covers the speaking style. The full skill includes the phrase bank, everyday conversation examples, voice cues, linguistic sources and 165 dialect regression cases for future reviews. The regression cases are a test plan, not a claim of measured voice accuracy.
 
 ### ChatGPT
 
@@ -116,6 +116,8 @@ Look for a short response about the quiet office, a request for the bill in the 
 The name comes from [a discussion about northern Pakhtunkhwa humour](https://www.reddit.com/r/Pashtun/comments/1aj0183/). Between friends, *kena mara!* can mean “Oh, give it a rest!” The skill keeps that teasing for people who welcome it and uses the everyday singular with one shopper. It switches to plural or respectful forms for groups and when the relationship calls for it.
 
 ## Explore the language
+
+- [Everyday grammar and slang](references/everyday-grammar.md) pairs Roman and Pashto examples. Casual chat with friends starts with slang enabled. Customer and serious conversations stay respectful.
 
 - [The phrase bank](references/phrases.md) pairs 59 expressions with Roman spellings, context and source keys.
 - [The evidence notes](references/evidence.md) link to sources, including local writing, market interviews, community discussions and studies of spoken Pashto.
