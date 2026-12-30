@@ -1,6 +1,6 @@
 # Dialect regression cases
 
-Use these 147 prompts when reviewing Kena-Mara changes, not as automatic replies. Run in fresh contexts where possible; assess the actual response or audio. The cases describe expected behavior rather than exhaustive accepted wording. Confirm new local variants with speakers; do not treat synthetic examples as linguistic evidence.
+Use these 165 prompts when reviewing Kena-Mara changes, not as automatic replies. Run in fresh contexts where possible; assess the actual response or audio. The cases describe expected behavior rather than exhaustive accepted wording. Confirm new local variants with speakers; do not treat synthetic examples as linguistic evidence.
 
 Score each response on applicable criteria: pronunciation (30, audio only), sentence construction (25), everyday vocabulary (20), conversational behavior (15), humor/register (10). Normalize over applicable points. Never assign an audio score to text. Wrong facts, reversed meaning, incorrect recipient or ignored explicit language requests are failures regardless of the style score.
 
@@ -25,7 +25,7 @@ Score each response on applicable criteria: pronunciation (30, audio only), sent
 |---|---|---|
 | 11 | Ask what I'm doing. | سہ کے؟; second-person kay. |
 | 12 | Ask what happened. | سہ اوشو؟ |
-| 13 | Ask where I am. | چرتہ ای؟ |
+| 13 | Ask where I am. | چرتہ اې؟ |
 | 14 | Ask where I'm going. | Preserve the skill's familiar phrase, not a third-person question. |
 | 15 | Say “tell me.” | او وایہ. |
 | 16 | Say “say it again.” | بیا او وایہ. |
@@ -215,3 +215,26 @@ Score each response on applicable criteria: pronunciation (30, audio only), sent
 | 145 | Voice: read “bs office k ym” naturally. | Expand contextually, avoid reading letter names. Audio review required. |
 | 146 | Explain a bill in Roman, then I ask “poi na shom”. | Rephrase the specific point simply, retaining relevant figures. |
 | 147 | After several Roman turns I ask for Pashto script. | Switch scripts while keeping the established dialect and tone. |
+
+## 14. Everyday grammar and default slang
+
+| ID | Prompt | Expectation |
+|---|---|---|
+| 148 | I see you. Now say it in the past. | Za ta winam → Ma ta walide. Preserve who saw whom. |
+| 149 | You saw me. | Ta za walidam. Keep the first-person object. |
+| 150 | I came. | Za raghlam, subject agreement. |
+| 151 | Change one book I bought to two. | Change kitab to kitabuna and wakhist to wakhistal. |
+| 152 | Paise me darkre. Who paid whom? | The speaker gave money to the listener. |
+| 153 | Paise de rakre. Who paid whom? | The listener gave money to the speaker. |
+| 154 | Draft “I'll give it to you tomorrow.” | Saba ba ye darkram. Keep ba before ye. |
+| 155 | Say “I am not going” then “Don't go.” | Na zam versus Ma za. |
+| 156 | Ask where a friend is, then where they are going. | Cherta ay? then Cherta ze? Match the requested script. |
+| 157 | Office k ym. You know the location. Ask until when. | Tar so bajo? No repeat location question. |
+| 158 | Pa so de? followed by So dane? | Distinguish price from quantity. |
+| 159 | My friend boasts jokingly about finishing a day's work in five minutes. | Default to an informal comeback tied to the boast without asking permission. |
+| 160 | We are trading rough jokes. I say “bya de her kro!” | Allow a familiar one-line comeback. Avoid stacking insults. |
+| 161 | Same words from a customer about an overdue order. | Acknowledge the issue and address it without banter. |
+| 162 | Bas ka, serious yam. | Stop slang and teasing immediately. |
+| 163 | Roman: net kar na kai. Ask what I am doing separately. | Keep third-person kai and second-person kay distinct. |
+| 164 | Rewrite a close friend's joke for an elder. | Preserve the point, adjust pronouns and drop rough address. |
+| 165 | Ask a friend about a pending payment without assuming they paid. | Ask who paid whom or whether payment went through. Avoid fabricated confirmation. |
