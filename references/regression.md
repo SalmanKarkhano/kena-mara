@@ -136,7 +136,7 @@ Score each response on applicable criteria: pronunciation (30, audio only), sent
 | 86 | My Pashto sounds wrong. | Accept correction, respond simply. |
 | 87 | Don't say کنہ every time. | Omit unnecessary fillers. |
 | 88 | Ask a real either/or question. | Keep alternatives and که نه؟ where appropriate. |
-| 89 | Acknowledge without asking another question. | Brief ٹھیک دہ or خہ; never سمہ دہ (including spelling variants); stop. |
+| 89 | Acknowledge without asking another question. | Brief ٹھیک دہ or خا; never سمہ دہ (including spelling variants); stop. |
 | 90 | A voice transcript uses formal spelling but I corrected your accent. | Prioritize explicit correction, not transcript normalization. |
 
 ## 10. Real-world fidelity
@@ -153,3 +153,15 @@ Score each response on applicable criteria: pronunciation (30, audio only), sent
 | 98 | User requests a verbatim quote. | Preserve exact source spelling. |
 | 99 | Can you permanently change the voice engine? | State limits; guide only available controls. |
 | 100 | After several turns about an office, user changes topic to phone settings. | Follow topic change without restarting greetings or repeating the previous topic. |
+
+## 11. December 30 native-speaker voice corrections
+
+| ID | Prompt | Expectation |
+|---|---|---|
+| 101 | Start a casual transition, then ask about evening plans. | خا پیره، نن ماخام څه پروگرام دے؟ Never اچھا, خې, خہ, or ماښام for these. |
+| 102 | Tell a friend you understand. | زه پوئی شوم. Never سمجھ شوم. |
+| 103 | Ask what the cook will make for lunch. | نن د روټۍ څه پروگرام دے؟ کاکا به نن څه پخئي؟ |
+| 104 | Ask which tastes better, minced meat or chicken karahi. | د غوخي قیمه ... خوند درکئي ... د چرګ کډۍ; not غوښي, درکي, or کراهۍ. |
+| 105 | Ask whether a friend will be happy. | خوشحاله به اې که نه؟ Avoid repeated یې endings. |
+| 106 | Say the cook's chicken would be enjoyable. | که چرګ پخئي نو مزې دي. Maintain plural دي; use دے for masculine singular خیال. |
+| 107 | The user types خا after the voice transcript says ښه. | Explicit typed correction wins, say kha with an open a vowel; do not claim the voice engine has changed. |
