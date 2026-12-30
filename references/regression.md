@@ -1,4 +1,4 @@
-# Dialect regression cases
+# Peshawari Pashto test prompts for AI chat and voice
 
 Use these 165 prompts when reviewing Kena-Mara changes, not as automatic replies. Run in fresh contexts where possible; assess the actual response or audio. The cases describe expected behavior rather than exhaustive accepted wording. Confirm new local variants with speakers; do not treat synthetic examples as linguistic evidence.
 
