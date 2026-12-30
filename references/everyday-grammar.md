@@ -1,4 +1,4 @@
-# Spoken grammar in everyday exchanges
+# Peshawari Pashto grammar and slang with Roman Pashto examples
 
 Use these original examples to choose the right form in context. The Roman column is a practical cue. Adapt vowels to the speaker. For a live reply choose one script.
 
