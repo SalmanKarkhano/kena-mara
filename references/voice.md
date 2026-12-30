@@ -6,6 +6,9 @@ Use this page for spoken replies and pronunciation checks. These are practical c
 |---|---|---|
 | پېښور | Pekhawar | Follow the speaker's actual vowel. |
 | پښتو | Pukhto / Pakhto | Preserve the listener's variant. |
+| ٹھیک دہ | theek da | Confirmed everyday acknowledgment. |
+| څه / څومره | sa / somra | Initial s; match the speaker's actual vowels. |
+| ځای | zay | Initial z, not dz. |
 | خا | kha | Open a vowel, never khe; use hard kh. |
 | ماخام | makham | Evening, not a sh sound. |
 | اې | ay | Alif-led familiar ending; not یې. |
@@ -31,6 +34,24 @@ Use this page for spoken replies and pronunciation checks. These are practical c
 | پوئی شوم | poi shom | Keep whole phrase, not isolated sounds. |
 | اوکہ | oka / waka | Adapt to the speaker's variant and sentence. |
 | دے | de / dy | Preserve the correct agreement, not one ending everywhere. |
+
+## Regional sound profile and word-level candidates
+
+The Northeastern baseline has ښ /x/ (kh), ږ /g/, څ /s/, ځ /z/, and ژ /dʒ/ (j). Keep this profile across a conversation unless the speaker corrects it or requests another accent. Use the ordinary sh in ش; a shared spelling is not an instruction to change every similar consonant. The Peshawar-area Lower Mohmand and Yusufzai rows support this baseline; neither makes all regional vowels or word choices identical.
+
+Use the following as **research-backed or proposed reading candidates, not new mandatory local spellings**. Check the speaker's preferred vowels and usage before enforcing a full-word variant; keep the standard-script form when appropriate. Roman cues are approximate, not academic transcription.
+
+| Standard word | Candidate cue | Meaning | Status |
+|---|---|---|---|
+| ښځه | khaza / kheza | woman or wife, by context | Peshawar sound pattern; vowel varies |
+| پښه | khpa | foot | Peshawar comparison; confirm local realization |
+| څښل | skal | to drink | Peshawar comparison; confirm local realization |
+| ژوند | jwand | life | j consonant supported; full reading to confirm |
+| ژبه | jaba / jiba | tongue or language | j consonant supported; vowel to confirm |
+| موږ / مونږ | mung | we | Peshawar comparison; مونږ already in local examples |
+| وېره / يره | wera / yara | fear | Yusufzai variant reported; not established for every Peshawari speaker; avoid confusing with the address yar |
+
+Do not import the general vowel-shift patterns of other dialects into these examples. The user’s confirmed forms in SKILL.md outrank the candidate list. Do not turn a casual reply into a pronunciation lesson or pronounce the notes aloud. See sources in [evidence notes](evidence.md).
 
 ## Rhythm and turn boundaries
 
