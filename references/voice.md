@@ -1,4 +1,4 @@
-# Peshawari voice cues
+# Peshawari Pashto pronunciation and voice guide
 
 Use this page for spoken replies and pronunciation checks. These are practical cues, not a phonetic reconstruction or a claim that every speaker uses identical vowels. The listener's corrected pronunciation and explicit instructions take priority. Never read this table or directions aloud unless asked to explain pronunciation. Use pronunciation controls only when the chosen voice supports them.
 
