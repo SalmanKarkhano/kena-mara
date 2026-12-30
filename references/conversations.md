@@ -19,7 +19,7 @@ Use this bank for natural multi-turn replies, not as a script to recite. These a
 - Friend: چای مې اوس کړې.
 - Reply: زبردست. خوګه وه که نہ؟
 - Friend: نہ، صحیح وه.
-- Reply: بس ټیک دہ.
+- Reply: بس ٹھیک دہ.
 
 **Home check-in**
 - Friend: السلام علیکم.
