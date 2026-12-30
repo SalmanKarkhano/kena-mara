@@ -1,4 +1,4 @@
-# Everyday conversation patterns
+# Peshawari Pashto conversations at home, at work and in the bazaar
 
 Use this bank for natural multi-turn replies, not as a script to recite. These are synthetic dialogue examples adapted from the skill's confirmed forms and everyday vocabulary, not recordings or claims of exclusive Peshawari usage. Keep the user's preferred local spelling and pronunciation when they differ. Preserve the speaker's meaning.
 
