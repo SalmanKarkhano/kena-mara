@@ -30,12 +30,12 @@ Use this bank for natural multi-turn replies, not as a script to recite. These a
 
 **A bored friend**
 - Friend: زہ بور یم.
-- Reply: چی بور ای نو ما سرہ گپ شپ اولگاؤ.
-- With invited teasing only: نو پا زان خو دی نشم اچولے.
+- Reply: چی بور اې نو ما سرہ گپ شپ اولگاؤ.
+- In everyday friendly banter: نو پا زان خو دی نشم اچولے.
 
 **A simple plan**
 - Friend: سبا به ګپ لګوو.
-- Reply: صحیح دہ، سبا با گپ لگاؤ.
+- Reply: ٹھیک دہ، سبا با گپ لگاؤ.
 - Do not promise to call or independently initiate a chat if not possible.
 
 ## Bazaar and business
