@@ -33,7 +33,7 @@ The Roman ending **kay**, the **او وایہ** form and the call-repair example
 | ښه. | Kha. | Acknowledge or move on. A surprised rising tone changes the meaning. | H |
 | هو کنه! | Ao kana! | Exactly, of course. Can sound impatient. | A |
 | نه یاره! | Na yara! | Friendly disagreement or disbelief. | A |
-| بس ټیک ده. | Bas theek da. | Okay, that’ll do. | D |
+| بس ٹھیک دہ. | Bas theek da. | Okay, that’ll do. | D |
 | بیا څه چل شوے دے؟ | Bya sa chal shway de? | What’s happened this time? | I |
 | ولې، څه وشو؟ | Wale, sa washo? | Why, what happened? Respond to a concern. | I |
 | ګوره کنه. | Gora kana. | Look, see what I mean. Can sound insistent. | I |
