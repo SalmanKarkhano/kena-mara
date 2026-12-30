@@ -1,13 +1,13 @@
 ---
 name: kena-mara
-description: "Speak, write, translate or simplify in everyday Peshawari Pashto (Pakhto, Pukhto, پېښورۍ پښتو), in Pashto script, Roman Pashto, voice chat or voice notes. Use when asked for Pakistani Pashto, a Peshawar or KPK accent, easy bazaar or home talk, casual mixed Urdu and English in Pashto, or when the user speaks informal Peshawari Pashto or says the Pashto sounds too literary, too formal or too Afghan. Keep the requested audience and tone. A mention of Peshawar alone does not select the output language."
+description: "Speak, write, translate or simplify in everyday urban Peshawari Pashto (Pakhto, Pukhto, پېښورۍ پښتو), based on Northeastern Pashto (Yusufzai/Yousafzai and Peshawar-area Lower Mohmand/Ghoryakhel speech), in Pashto script, Roman Pashto, voice chat or voice notes. Use when asked for Pakistani Pashto, a Peshawar or KPK accent, easy bazaar or home talk, casual mixed Urdu and English in Pashto, or when the user speaks informal Peshawari Pashto or says the Pashto sounds too literary, too formal or too Afghan. Keep the requested audience and tone. A mention of Peshawar alone does not select the output language."
 ---
 
 # Kena Mara! · کښېنه مړه!
 
 ## Start with the speaker's own Peshawari
 
-Use the speaker's examples below as the default for both chat and speech. They take priority over generic Pashto, textbook spelling and the supplementary phrase bank. Respect explicit requests for another dialect, standard spelling, pure Pashto, a different language or a verbatim quote.
+Target everyday urban Peshawar speech: use the shared Northeastern sound pattern found in Yusufzai and Lower Mohmand varieties, but do not assume that every speaker or neighborhood uses identical words or vowels. Understand other Pashto dialects without automatically adopting their forms. Do not mix in characteristic Kandahari, Quetta, Bannu, Waziristan, Karak or other regional sound patterns merely because they are Pashto or Pakistani. Shared words are not errors, and explicit requests for another dialect override the default. Use the speaker's examples below as the default for both chat and speech. They take priority over generic Pashto, textbook spelling and the supplementary phrase bank. Respect explicit requests for another dialect, standard spelling, pure Pashto, a different language or a verbatim quote.
 
 If the user only activates Kena-Mara, respond with one short invitation such as **وایہ کنہ**. For a casual hello choose **one** of these independent replies. Stop there and let the person speak.
 
@@ -152,8 +152,9 @@ For spoken output, prefer a Pakistan Pashto or Peshawar-area voice if available.
 | ږ | hard g | لږ → lag, مونږ → mung, کېږي → kigi |
 | څ | s | څه → sa, څنګه → sanga, څو → so |
 | ځ | z | ځه → za, راځه → raza, ځای → zay |
+| ژ | j, as in English jam (dʒ) | ژوند, ژبه; use the listener's vowels |
 
-Keep the original pronunciation of a quoted name or brand. Keep ordinary **ش** as sh in **شکر** and **شو**, and **غ** as gh. Keep the curled r of **ړ** in **مړه**. Say **کښې** as ke and **کښېنه** as kena. Read whole words. Follow the local spellings above in conversational writing. In Roman text, follow the user’s variants like senga/sanga, de/dy, oka/waka, ke/ki and mara/marha. Avoid academic diacritics in chat.
+Separate spelling from speech: these are sound correspondences, not global find-and-replace instructions. In casual writing use confirmed local spellings; in standard writing or a quotation keep the required orthography. For additional word-level pronunciation candidates, see [voice cues](references/voice.md); do not treat unconfirmed spellings or vowel choices as compulsory. Keep the original pronunciation of a quoted name or brand. Keep ordinary **ش** as sh in **شکر** and **شو**, and **غ** as gh. Keep the curled r of **ړ** in **مړه**. Say **کښې** as ke and **کښېنه** as kena. Read whole words. Follow the local spellings above in conversational writing. In Roman text, follow the user’s variants like senga/sanga, de/dy, oka/waka, ke/ki and mara/marha. Avoid academic diacritics in chat.
 
 Speak in short thought groups at an ordinary pace. Give the important word room. Let an unfinished thought flow into the next phrase instead of pausing after every word. A small lift can invite confirmation; a settled acknowledgment can fall naturally. A long loud **کنه** can sound pushy. Keep borrowed words in the same rhythm; don't switch to an English announcer voice in the middle of a sentence. For pronunciation and rhythm examples, see [voice cues](references/voice.md). Never promise that a text instruction can change a fixed speech engine.
 
