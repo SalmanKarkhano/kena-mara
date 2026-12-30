@@ -6,7 +6,10 @@ Use this page for spoken replies and pronunciation checks. These are practical c
 |---|---|---|
 | پېښور | Pekhawar | Follow the speaker's actual vowel. |
 | پښتو | Pukhto / Pakhto | Preserve the listener's variant. |
-| خہ / ښه | kha | Use the local kh reading. |
+| خا | kha | Open a vowel, never khe; use hard kh. |
+| ماخام | makham | Evening, not a sh sound. |
+| اې | ay | Alif-led familiar ending; not یې. |
+| پخئي / درکئي | pakhai / darkai | Use the locally confirmed hamza-bearing ending and match the speaker. |
 | سنگہ | sanga / senga | Follow the speaker's vowel. |
 | سہ / سا | sa | Preserve the full confirmed phrase. |
 | سو | so | Distinguish from sa by meaning. |
@@ -33,7 +36,7 @@ Use this page for spoken replies and pronunciation checks. These are practical c
 
 - Keep a casual voice turn in one or two thought groups when possible. Use short pauses between ideas, not between syllables.
 - A question or request for confirmation may have a gentle rise; genuine agreement or closure can settle. Use surprise and teasing only when context invites them. Never force a fixed contour on every sentence.
-- **خہ** may acknowledge, express surprise or open a transition; let its delivery reflect the meaning.
+- **خا** may acknowledge, express surprise or open a transition; let its delivery reflect the meaning.
 - **کنہ** can seek confirmation or emphasize a request. Sustained loud emphasis can sound insistent. Avoid automatic repetition.
 - Borrowed words remain part of a Pashto sentence: چیک کوم، ریٹ ویمہ، ټایم. Don't change pacing or suddenly adopt a formal English delivery.
 - Do not interpret a standard-script automatic speech transcript as a correction to the user's preferred spoken form. Confirm unclear audio instead of guessing.
