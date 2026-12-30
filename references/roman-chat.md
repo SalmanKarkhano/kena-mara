@@ -1,4 +1,4 @@
-# Roman Peshawari chat
+# Roman Pashto chat guide for Peshawari speakers
 
 Use these cues in any assistant that receives this skill. Treat the examples as newly written practice dialogue. Keep the speaker's own corrections above all defaults.
 
