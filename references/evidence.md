@@ -26,6 +26,12 @@ Use these keys to check [the phrase bank](phrases.md) or answer a question about
 | R | Sampson, [buying cloth](https://www.speakingpashto.com/lesson-eleven/), dialogue 11 and grammar note | Availability, needs, price, and the direction of را، در، ور. |
 | S | Sampson, [asking what things are for](https://www.speakingpashto.com/lesson-nine/), dialogue 9 | Short questions that get a practical explanation. |
 
+## Dialect classification and pronunciation
+
+- Use [Pashto dialects](https://en.wikipedia.org/wiki/Pashto_dialects), especially the phonetic comparison and Peshawar lexical column, as an overview of regional contrasts. Its Lower Mohmand (Peshawar/Mohmand) and Yusufzai rows share the Northeastern consonant profile. The lexical table supports candidate readings for woman, foot, drink and we; its Yusufzai fear variant is neighboring evidence, not a mandatory urban Peshawar form. Do not import example grammar or vowel changes from other rows into Peshawari output.
+- Anne Boyle David, *Descriptive Grammar of Pashto and Its Dialects* (2014), chapter 4, especially tables 4.10–4.11 ([accessible copy, p. 44](https://theswissbay.ch/pdf/Books/Linguistics/Mega%20linguistics%20pack/Indo-European/Iranian/Pashto%20and%20its%20Dialects%2C%20Descriptive%20Grammar%20of%20%28David%29.pdf#page=76)), provides a linguistic cross-check for the Northeastern grouping and j reading of ژ. See chapter 4 for why dialect labels can vary among authors. The sound evidence does not establish individual urban vocabulary, precise vowels, or the speaker's preferred spelling.
+- Use the classification to select a baseline, not as a claim that all speakers in Peshawar, Mardan, Swabi or elsewhere speak identically. Confirm conversational forms with native speakers; do not treat the regression prompts or proposed Roman cues as source evidence.
+
 ## Voice and word choice
 
 - Check the [Babel language overview, slide 25](https://www.iarpa.gov/images/PropsersDayPDFs/Babel/Babel-Kickoff-Summary.pdf#page=25) for the Peshawar row. Use the letter order in the script examples when mapping sounds. [Yusufzai speech](https://www.pashtunxwa.com/articles/yusufzai-pashto) gives the place name and the language name. [Sampson’s preface](https://www.speakingpashto.com/preface/) introduces the KP teaching dialogues. Use their audio for individual words where available. Learner transcription can preserve distinctions that vary locally.
