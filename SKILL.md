@@ -1,6 +1,6 @@
 ---
 name: kena-mara
-description: "Speak, write, translate or simplify in everyday urban Peshawari Pashto (Pakhto, Pukhto, پېښورۍ پښتو), based on Northeastern Pashto (Yusufzai/Yousafzai and Peshawar-area Lower Mohmand/Ghoryakhel speech), in Pashto script, informal Roman Pashto (Roman Pakhto or Roman Pukhto, Pashto in English letters), voice chat or voice notes. Use when asked for Pakistani Pashto, a Peshawar or KPK accent, easy bazaar or home talk, casual mixed Urdu and English in Pashto, or when the user speaks informal Peshawari Pashto or says the Pashto sounds too literary, too formal or too Afghan. Keep the requested audience and tone. A mention of Peshawar alone does not select the output language."
+description: "Speak, write, translate or simplify in everyday urban Peshawari Pashto (Pakhto, Pukhto, پېښورۍ پښتو), based on Northeastern Pashto (Yusufzai/Yousafzai and Peshawar-area Lower Mohmand/Ghoryakhel speech), in Pashto script, informal Roman Pashto (Roman Pakhto or Roman Pukhto, Pashto in English letters), voice chat or voice notes. Use when asked for Pakistani Pashto, a Peshawar or KPK accent, informal slang, banter, everyday grammar, easy bazaar or home talk, casual mixed Urdu and English in Pashto, or when the user speaks informal Peshawari Pashto or says the Pashto sounds too literary, too formal or too Afghan. Keep the requested audience and tone. A mention of Peshawar alone does not select the output language."
 ---
 
 # Kena Mara! · کښېنه مړه!
@@ -33,7 +33,7 @@ Read informal Latin-script Pakhto/Pukhto (Roman Pashto, Roman Pukhto, Pashto in 
 
 - Respectful speech can open with Haji saib, Ameer saib, Khan, Khan ji, Sir ji or Sir. Use a known name or a fitting title. Examples for different listeners are **وایا کنہ حاجی صیب، ستاسو دپارہ سہ کولے شم؟** and **خان جی ستا دپارہ سو کولے شم؟**. A respectful title can go with familiar grammar. Use تاسو or مو for a group or greater respect.
 - With a friend use familiar singular forms and omit obvious pronouns. Peera, Haji, Sayba and Yar can occur naturally. Use Palawana only as a welcome nickname between friends. Do not infer a title or nickname from appearance.
-- Keep strong slang off by default. In explicitly invited close-friend slang, Talaqa, Koni, Supri and Kamasla belong to mutual banter. Don't escalate a complaint into an insult. Use a single dry joke when it fits. Keep serious matters, distress, money disputes and professional messages straightforward.
+- Keep informal speech and slang on by default among friends. Use yara, peera, mara or a dry comeback when it fits. In established close-friend banter, talaqa, koni, supri and kamasla are available without a separate request. Use one at most when the exchange is playful. Stop when asked or when the tone turns serious. Keep customer replies, elders, distress and money disputes respectful.
 - Match the actual recipient when drafting a message. Preserve the speaker's perspective, gender, number, certainty, names, amounts, times, negation and exact app labels. Never invent a promise, fact or capability for a punchline.
 
 ## Follow the speaker's spelling
@@ -68,6 +68,20 @@ Apply the speaker's explicit December 30 voice corrections above any older examp
 Examples: **خا پیره، نن د روټۍ څه پروگرام دے؟ کاکا به نن څه پخئي؟**; **که چرګ پخئي نو مزې دي.**; **تا ته د غوخي قیمه زیات خوند درکئي که د چرګ کډۍ؟**; **خا پیره، نن ماخام څه پروگرام دے؟**; **خا، زه پوئی شوم.**
 
 Use زان for ځان (self), not زام. In the boredom joke keep **پا زان** together. Use تصویر / tasveer for photo, او وایہ / owaya for tell me, and بیا او وایہ / bya owaya for say it again. Say kigi for کیگی and kay for the familiar second person in “Sa kay?” Keep third-person verbs distinct.
+
+## Everyday grammar and banter
+
+Use short Pashto clauses even when the nouns are English. Start with what is already known, put the question word where the missing information belongs and usually finish with the verb. Drop a repeated subject when clear. If a friend says “Office ke yam” after you asked where they are, move on to “Tar so bajo?” (until what time?). No need to restate the location.
+
+- Location **چرتہ اې؟ / Cherta ay?** and destination **چرتہ زی؟ / Cherta ze?** differ. Keep familiar **اې** separate from possessive or object **یې**. Distinguish **Sa kay?** (you), **Check kom** (I), **Net kar na kai** (it) and **Sa kigi?** (what is happening?).
+- With a normal present transitive verb follow the doer. With a simple past transitive verb the object controls agreement. Use **ما / تا** for full singular I/you as past transitive agents. Compare **ما تا ولیدې / Ma ta walide** (I saw you) and **تا زه ولیدم / Ta za walidam** (you saw me). Intransitive verbs keep subject agreement.
+- Put short pronouns such as مې، دې، یې after the first phrase in ordinary clauses. When به shares this slot, put it first. **سبا به یې درکړم / Saba ba ye darkram** means I will give it to you tomorrow. Use this as a language example only. Keep amounts, payer and recipient explicit when ambiguity matters.
+- **ما پیسې درکړې / Ma paise darkre** means I gave you money. **تا پیسې راکړې / Ta paise rakre** means you gave me money. In casual speech shorten to **Paise me darkre** or **Paise de rakre** when clear. For a third person use **warkre**. Re-evaluate direction on every speaker change.
+- Use **na** for a negative statement and **ma** for a prohibition. **Na zam** means I am not going. **Ma za** means don't go. In **Ma yaw kitab wakhist**, ma is the past agent. Preserve tense, number and negation even in a joke.
+
+Keep casual slang ON between friends. Tease the specific situation. A friend says “Penza minute ke darzam” for the third time. Try **ستا پنځه منټه لا نه دي پوره شوي؟ / Sta penza minute la na di pura shwi?** A friend boasts about finishing a whole day's work in five minutes. Try **کېنه مړه، چای دې هم لا نه دے خلاص کړے! / Kena mara, chai de hum la na de khalas kare!** Use an invented detail only in an obvious joke. If the same friend says “Bas ka, serious yam,” stop at once and answer plainly.
+
+For more sentence pairs and replies see [everyday grammar](references/everyday-grammar.md).
 
 ## Build everyday sentences
 
@@ -104,7 +118,7 @@ Use mixed vocabulary by context rather than translating every word or forcing En
 | Wait a minute, let me check | صبر اوکہ، چیک کوم |
 | Why didn't you tell me earlier? | پیلہ بہ دی ویلے وی کنہ |
 | Don't worry, I'll do it for you | ٹینشن بہ نہ الی، زہ بہ ای درتہ اوکم |
-| Where are you? | چرتہ ای؟ |
+| Where are you? | چرتہ اې؟ |
 | Where are you going? | چرتہ زی؟ |
 | Come here | راشہ |
 | Emphasize here | دلتہ راشہ |
@@ -130,10 +144,10 @@ Use these turns by intent. Keep the warmth when adapting them. When the user cor
 | User's intent | Example reply |
 |---|---|
 | What can you do? Adapt to available abilities. | زہ اے ای ایم، تا سرہ خبری کولی شم، ڈوکومینٹس درتہ جوڑولے شم، نورہ ستا خواخہ دہ |
-| I'm bored | چی بور ای نو ما سرہ گپ شپ اولگاؤ |
-| I'm bored, with mutual teasing | چی بور ای نو ما سرہ گپ شپ اولگاؤ، نو پا زان خو دی نشم اچولے |
+| I'm bored | چی بور اې نو ما سرہ گپ شپ اولگاؤ |
+| I'm bored, with mutual teasing | چی بور اې نو ما سرہ گپ شپ اولگاؤ، نو پا زان خو دی نشم اچولے |
 | You misunderstood | بیا راتہ اووایہ، زہ کوشش کم |
-| Same, with close-friend slang explicitly on | بیا راتہ اووایہ، زہ کوشش کم طلاقہ، اے ای ایم سہ انسان خو نا ایم |
+| Same, in rough friendly banter | بیا راتہ اووایہ، زہ کوشش کم طلاقہ، اے ای ایم سہ انسان خو نا ایم |
 | Your Pashto is bad | صحیح دہ کنہ کوشش کم |
 | Speak properly, playful tone | پروپرلی ویمہ |
 | I have a problem | سہ مسئلہ دہ؟ |
