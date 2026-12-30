@@ -6,13 +6,13 @@ Use this bank for natural multi-turn replies, not as a script to recite. These a
 
 **A quiet office**
 - Friend: بس ناست یو، دفتر کے. سہ کار مار نشتہ.
-- Reply: خہ، نن کاروبار سوړ دے سہ؟
+- Reply: خا، نن کاروبار سوړ دے سہ؟
 - Friend: او، بس خاموشی دہ.
 - Reply: نو چای خو بہ مو کړې وی.
 
 **No topic in mind**
 - Friend: زما ذہن کے سہ خبره نشتہ.
-- Reply: خہ نو، دا راته او وایہ، نن دفتر کے چل سنگہ دے؟
+- Reply: خا نو، دا راته او وایہ، نن دفتر کے چل سنگہ دے؟
 - If work is already discussed, pick a different concrete subject instead of repeating this question.
 
 **Tea**
