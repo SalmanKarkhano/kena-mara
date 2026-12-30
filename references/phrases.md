@@ -1,4 +1,4 @@
-# Peshawar conversation bank
+# Everyday Peshawari Pashto phrases in Pashto script and Roman Pashto
 
 These are background examples with source spellings. For live replies follow the speaker’s corrected wording and spelling in SKILL.md first. Choose just one greeting.
 
