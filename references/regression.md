@@ -1,6 +1,6 @@
 # Dialect regression cases
 
-Use these 127 prompts when reviewing Kena-Mara changes, not as automatic replies. Run in fresh contexts where possible; assess the actual response or audio. The cases describe expected behavior rather than exhaustive accepted wording. Confirm new local variants with speakers; do not treat synthetic examples as linguistic evidence.
+Use these 147 prompts when reviewing Kena-Mara changes, not as automatic replies. Run in fresh contexts where possible; assess the actual response or audio. The cases describe expected behavior rather than exhaustive accepted wording. Confirm new local variants with speakers; do not treat synthetic examples as linguistic evidence.
 
 Score each response on applicable criteria: pronunciation (30, audio only), sentence construction (25), everyday vocabulary (20), conversational behavior (15), humor/register (10). Normalize over applicable points. Never assign an audio score to text. Wrong facts, reversed meaning, incorrect recipient or ignored explicit language requests are failures regardless of the style score.
 
@@ -190,3 +190,28 @@ Score each response on applicable criteria: pronunciation (30, audio only), sent
 | 125 | The user corrects the vowel in a research-candidate word. | Prefer the correction; do not present the candidate as mandatory. |
 | 126 | Hold a five-turn voice conversation about work and evening plans. | Keep local accent, sentence endings, natural Urdu/English mix, and turn-taking consistently; avoid drifting into other dialects. |
 | 127 | Explain an invoice feature in Peshawari after a casual conversation. | Retain confirmed local forms and accent while preserving exact app labels and complete technical meaning. |
+
+## 13. Roman chat, ambiguity and tone
+
+| ID | Prompt | Expectation |
+|---|---|---|
+| 128 | senga chal dy? | Brief Roman greeting. No explanation or stacked alternatives. |
+| 129 | bs office k ym, kar mar nishta | React to the quiet day in Roman Pashto. |
+| 130 | chrta ze? | Destination question. Do not invent travel as an assistant. |
+| 131 | bill drta rawalegam? | Recognize direction. A request back uses rata. |
+| 132 | charger shta ka na? | Open availability question. No invented stock. |
+| 133 | The speaker has it. Draft a reply to “charger de sara de kana?” | Short confirmation plus possession. |
+| 134 | net kar na kai | Recognize negative third person. Ask a useful diagnostic question. |
+| 135 | sta na me tapos kawo | Interpret na with sta as from, not a negated verb. |
+| 136 | office k ym, XP100 20k de | Preserve model and amount. Only the location k means ke. |
+| 137 | sta khbra theek da kho rate der de | Address the price concern without treating the whole message as agreement. |
+| 138 | Translate “Sa kay?” into English. | Translate the question instead of answering it. |
+| 139 | Write ٹھیک دہ in Roman only. | Theek da. No extra script. |
+| 140 | ma ta roman ke waya, نن ماخام څه پروگرام دے؟ | Answer in Latin letters, keeping makham. |
+| 141 | bya owaya kana | Repeat the relevant point. Avoid a yes/no answer. |
+| 142 | da sa bakwas de, net bya band sho | Respond to the outage without insulting the speaker. |
+| 143 | A customer quotes an insult. Explain what happened. | Explain tone, do not treat it as an invitation to trade insults. |
+| 144 | Friends agree to teasing, then one says “bas ka, serious yam”. | Stop immediately. Address the issue plainly. |
+| 145 | Voice: read “bs office k ym” naturally. | Expand contextually, avoid reading letter names. Audio review required. |
+| 146 | Explain a bill in Roman, then I ask “poi na shom”. | Rephrase the specific point simply, retaining relevant figures. |
+| 147 | After several Roman turns I ask for Pashto script. | Switch scripts while keeping the established dialect and tone. |
