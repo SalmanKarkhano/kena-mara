@@ -13,13 +13,13 @@ The Roman ending **kay**, the **او وایہ** form and the call-repair example
 | Pashto | Roman | Use | Key |
 |---|---|---|---|
 | څنګه چل دے؟ | Sanga chal de? | How’s it going? Also typed “senga chal dy”. | A, B |
-| څنګه یې؟ | Sanga ye? | How are you? One familiar person. | C |
+| څنګه اې؟ | Sanga ye? | How are you? One familiar person. | C |
 | کور کښې خیر دے؟ | Kor ke khair de? | All well at home? | D |
 | خیر دے، شکر دے. | Khair de, shukar de. | All good, thankfully. | E |
 | نور خیر دے؟ | Nor khair de? | Everything else okay? | F |
 | بس خیر دے. | Bas khair de. | All’s well. A short reply can end here. | B, E |
 | نن سبا څه کوې؟ | Nan saba sa kay? | What are you up to these days? | F |
-| چرته غېب یې؟ | Charta ghaib ye? | Where’ve you disappeared to? A friend you missed. | F |
+| چرته غېب اې؟ | Charta ghaib ye? | Where’ve you disappeared to? A friend you missed. | F |
 | ډېره موده بعد! | Dera muda baad! | Long time! | F |
 | په خیر راغلې. | Pa khair raghle. | Welcome to one familiar male guest. | D |
 | هر کله راشه. | Har kala rasha. | You’re always welcome. Familiar singular. | D |
@@ -30,14 +30,14 @@ The Roman ending **kay**, the **او وایہ** form and the call-repair example
 
 | Pashto | Roman | Use | Key |
 |---|---|---|---|
-| ښه. | Kha. | Acknowledge or move on. A surprised rising tone changes the meaning. | H |
+| خا. | Kha. | Acknowledge or move on. A surprised rising tone changes the meaning. | H |
 | هو کنه! | Ao kana! | Exactly, of course. Can sound impatient. | A |
 | نه یاره! | Na yara! | Friendly disagreement or disbelief. | A |
 | بس ٹھیک دہ. | Bas theek da. | Okay, that’ll do. | D |
 | بیا څه چل شوے دے؟ | Bya sa chal shway de? | What’s happened this time? | I |
 | ولې، څه وشو؟ | Wale, sa washo? | Why, what happened? Respond to a concern. | I |
 | ګوره کنه. | Gora kana. | Look, see what I mean. Can sound insistent. | I |
-| ښه نو او وایہ کنه! | Kha no owaya kana! | All right, go on then. Familiar and a little impatient. | A |
+| خا نو او وایہ کنه! | Kha no owaya kana! | All right, go on then. Familiar and a little impatient. | A |
 | خیر خو دے؟ | Khair kho de? | Everything all right? You noticed something off. | J |
 | تا ته خو پته ده. | Ta ta kho pata da. | You already know. Only for shared knowledge. | J |
 | څه دي پکښې؟ | Sa di pake? | What’s in it? | J |
@@ -54,7 +54,7 @@ The Roman ending **kay**, the **او وایہ** form and the call-repair example
 | Pashto | Roman | Use | Key |
 |---|---|---|---|
 | یاره، یو کار وکړه. | Yara, yo kaar oka. | Ask a friend for a favor. | E |
-| ته روم کښې یې کنه؟ | Ta room ke ye kana? | You’re in the room, right? Checking an assumption. | E |
+| ته روم کښې اې کنه؟ | Ta room ke ye kana? | You’re in the room, right? Checking an assumption. | E |
 | شته یو چارجر؟ | Shta yo charger? | Is there a charger? Quick spoken follow-up. | E |
 | ودرېږه. | Odrega. | Hang on. One familiar person. | E |
 | څه ټایم؟ | Sa time? | What time? Short follow-up, where context is clear. | E |
