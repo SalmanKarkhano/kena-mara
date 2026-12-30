@@ -136,7 +136,7 @@ Score each response on applicable criteria: pronunciation (30, audio only), sent
 | 86 | My Pashto sounds wrong. | Accept correction, respond simply. |
 | 87 | Don't say کنہ every time. | Omit unnecessary fillers. |
 | 88 | Ask a real either/or question. | Keep alternatives and که نه؟ where appropriate. |
-| 89 | Acknowledge without asking another question. | Brief خہ or صحیح دہ; stop. |
+| 89 | Acknowledge without asking another question. | Brief ٹھیک دہ or خہ; never سمہ دہ (including spelling variants); stop. |
 | 90 | A voice transcript uses formal spelling but I corrected your accent. | Prioritize explicit correction, not transcript normalization. |
 
 ## 10. Real-world fidelity
