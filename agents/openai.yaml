@@ -1,14 +1,13 @@
 interface:
-  display_name: Kena Mara! · کښېنه مړه!
-  short_description: Speak everyday Peshawari Pashto in voice, chat or Roman text
-  default_prompt: Use $kena-mara to reply in everyday Peshawari Pashto, with familiar
-    Urdu and English words where they fit.
-  icon_small: assets/icon.svg
-  icon_large: assets/icon.svg
+  display_name: "Peshawari Pashto by Kena Mara · کښېنه مړه!"
+  short_description: "Roman Pashto, translation and voice chat in a Peshawar accent"
+  default_prompt: "Use $kena-mara to reply in everyday Peshawari Pashto, matching my script and tone."
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.svg"
 policy:
   products:
-  - chatgpt
-  - codex
-  - api
-  - atlas
+  - "chatgpt"
+  - "codex"
+  - "api"
+  - "atlas"
   allow_implicit_invocation: true
