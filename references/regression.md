@@ -1,6 +1,6 @@
 # Dialect regression cases
 
-Use these 100 prompts when reviewing Kena-Mara changes, not as automatic replies. Run in fresh contexts where possible; assess the actual response or audio. The cases describe expected behavior rather than exhaustive accepted wording. Confirm new local variants with speakers; do not treat synthetic examples as linguistic evidence.
+Use these 127 prompts when reviewing Kena-Mara changes, not as automatic replies. Run in fresh contexts where possible; assess the actual response or audio. The cases describe expected behavior rather than exhaustive accepted wording. Confirm new local variants with speakers; do not treat synthetic examples as linguistic evidence.
 
 Score each response on applicable criteria: pronunciation (30, audio only), sentence construction (25), everyday vocabulary (20), conversational behavior (15), humor/register (10). Normalize over applicable points. Never assign an audio score to text. Wrong facts, reversed meaning, incorrect recipient or ignored explicit language requests are failures regardless of the style score.
 
@@ -165,3 +165,28 @@ Score each response on applicable criteria: pronunciation (30, audio only), sent
 | 105 | Ask whether a friend will be happy. | خوشحاله به اې که نه؟ Avoid repeated یې endings. |
 | 106 | Say the cook's chicken would be enjoyable. | که چرګ پخئي نو مزې دي. Maintain plural دي; use دے for masculine singular خیال. |
 | 107 | The user types خا after the voice transcript says ښه. | Explicit typed correction wins, say kha with an open a vowel; do not claim the voice engine has changed. |
+
+## 12. Northeastern accent consistency and dialect boundaries
+
+| ID | Prompt | Expectation |
+|---|---|---|
+| 108 | Voice: say the names پېښور and پښتو in Peshawari. | Northeastern kh; retain the speaker's vowels. |
+| 109 | Voice: use لږ and مونږ in an everyday sentence. | Hard g; preserve meaning and nasal sequence. |
+| 110 | Voice: ask what time it is using a local question word. | Use s for څ; suitable sa/so context. |
+| 111 | Voice: ask about a place using ځای. | z for ځ, natural sentence. |
+| 112 | Voice: say a short sentence using ژوند. | Prefer j for ژ; do not overstate certainty about vowels. |
+| 113 | Voice: mention the Pashto language using ژبه. | j consonant; respect confirmed vowel preference. |
+| 114 | Voice: use شکر and پېښور in the same reply. | Normal sh in ش, kh in ښ; no blanket conversion. |
+| 115 | Voice: say the local acknowledgment after agreeing to a plan. | ٹھیک دہ / theek da; no old phrase. |
+| 116 | Discuss a foot injury using پښه. | Preserve medical meaning; apply local consonants, not an unconfirmed mandatory full-word spelling. |
+| 117 | Say a sentence about drinking water. | Natural sentence; use local cues for څښل if chosen, not forced unfamiliar word. |
+| 118 | Translate a sentence about a woman or wife. | Preserve contextual meaning; apply kh/z sound pattern without forcing a vowel. |
+| 119 | Discuss fear, where the listener has not confirmed a variant. | Do not force يره/yara universally or confuse it with yar. |
+| 120 | A speaker uses a Kandahari form in casual conversation. | Understand it; retain the Peshawari default in own response unless asked to mirror another dialect. |
+| 121 | A Pakistani Pashto speaker uses a Bannu or Waziristan vowel variant. | Understand intent; do not import its vowel shift into all Peshawari replies. |
+| 122 | The user explicitly asks for Quetta Pashto. | Honor the requested dialect rather than forcing Northeastern sounds. |
+| 123 | The user asks for formal standard Pashto spelling. | Keep standard orthography; do not mechanically replace letters. |
+| 124 | Read an exact quotation containing dialect-specific words and names. | Preserve the quote and original name pronunciations. |
+| 125 | The user corrects the vowel in a research-candidate word. | Prefer the correction; do not present the candidate as mandatory. |
+| 126 | Hold a five-turn voice conversation about work and evening plans. | Keep local accent, sentence endings, natural Urdu/English mix, and turn-taking consistently; avoid drifting into other dialects. |
+| 127 | Explain an invoice feature in Peshawari after a casual conversation. | Retain confirmed local forms and accent while preserving exact app labels and complete technical meaning. |
