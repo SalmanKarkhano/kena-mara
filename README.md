@@ -1,10 +1,26 @@
-# Kena Mara! · کښېنه مړه!
+# Peshawari Pashto AI Skill for ChatGPT, Gemini and Claude | Kena Mara
 
-An AI skill for the Pashto you hear in everyday conversations around Peshawar, Pakistan. It guides an agent through Pashto script, Roman Pashto and voice replies, with familiar Urdu and English words where they fit.
+**Kena Mara · کښېنه مړه!** helps AI assistants speak, write and translate everyday **Peshawari Pashto**. Use Pashto script or Roman Pashto, practice conversation in a Peshawar accent, or turn an English or Urdu message into something you would say to a friend, customer or elder in Pakistan.
 
-> **سنگہ منگہ چل دے؟**  
-> *Sanga manga chal de?*  
-> How’s it going?
+[Copy the Pashto voice and chat prompt](Kena-Mara-Voice-Prompt.txt) · [Install the skill](#install-kena-mara) · [Browse Pashto phrases](references/phrases.md) · [Read the Roman Pashto guide](references/roman-chat.md)
+
+| English | پېښورۍ پښتو | Roman Pashto |
+|---|---|---|
+| How’s it going? | سنگہ منگہ چل دے؟ | Sanga manga chal de? |
+| Where are you? | چرتہ اې؟ | Cherta ay? |
+| Where are you going? | چرتہ زی؟ | Cherta ze? |
+| Okay, tell me what happened. | ٹھیک دہ، وایہ سہ اوشو؟ | Theek da, waya sa osho? |
+
+## How to make an AI assistant speak Peshawari Pashto
+
+Paste the [standalone Kena Mara prompt](Kena-Mara-Voice-Prompt.txt) into a chat, or install the skill below. Then try one of these requests.
+
+- **Conversation** — “Speak in Peshawari Pashto. Talk to me like a friend from Peshawar. Ask one question at a time.”
+- **English to Roman Pashto** — “Translate ‘Send me a photo of the bill’ into Roman Pashto. Give me only the message.”
+- **Urdu to Pashto** — “اس جملے کو عام پشاوری پشتو میں لکھیں۔ آپ کو کون سا ماڈل چاہیے؟”
+- **Voice practice** — “Let’s practice buying something in a Peshawar bazaar. You’re the shopkeeper. Keep your replies short.”
+
+For example, the bill request becomes **Da bill tasveer rata rawalega.** In Pashto script, it reads **د بل تصویر راته راولېږه.** For pronunciation, follow the [Peshawari accent guide](references/voice.md). The voice you hear depends on your assistant’s speech engine.
 
 ## Install Kena Mara
 
@@ -115,11 +131,28 @@ Look for a short response about the quiet office, a request for the bill in the 
 
 The name comes from [a discussion about northern Pakhtunkhwa humour](https://www.reddit.com/r/Pashtun/comments/1aj0183/). Between friends, *kena mara!* can mean “Oh, give it a rest!” The skill keeps that teasing for people who welcome it and uses the everyday singular with one shopper. It switches to plural or respectful forms for groups and when the relationship calls for it.
 
+## Questions about Pakistani Pashto
+
+### Is Roman Pashto the same as Roman Urdu?
+
+Roman Pashto uses Latin letters to write Pashto. Roman Urdu uses them to write Urdu. In a message like *bs office k ym*, the English noun sits inside a Pashto sentence. Kena Mara reads it as *bas office ke yam* (“I’m just at the office”). See [common chat abbreviations](references/roman-chat.md#reading-fast-messages).
+
+### Which Pashto dialect does Kena Mara use?
+
+The default is everyday speech around Peshawar in Khyber Pakhtunkhwa (KPK), Pakistan. It draws on Northeastern Pashto, including Yusufzai (Yousafzai) and Lower Mohmand speech. You may see the language written as Pakhto or Pukhto. Speakers differ across Peshawar and nearby areas, so your corrections take priority.
+
+### Can I use slang with friends and still write politely to a customer?
+
+Yes. Tell the assistant who will read your message. A friend joking about being late can get a playful comeback. A customer waiting for a delivery should get a clear answer. Compare [home, shop and phone conversations](references/conversations.md) or practice [who paid whom in Pashto](references/everyday-grammar.md#keep-track-of-who-did-what).
+
+### How do I use Kena Mara in an AI agent?
+
+Use the installation name `kena-mara`. The [agent instructions](SKILL.md) describe when to use the skill. Keep the accompanying references with it for examples and the [dialect review prompts](references/regression.md). You can also use the [plain-text prompt](Kena-Mara-Voice-Prompt.txt) in an assistant that accepts custom instructions.
+
 ## Explore the language
 
 - [Everyday grammar and slang](references/everyday-grammar.md) pairs Roman and Pashto examples. Casual chat with friends starts with slang enabled. Customer and serious conversations stay respectful.
-
-- [The phrase bank](references/phrases.md) pairs 59 expressions with Roman spellings, context and source keys.
+- [The phrase bank](references/phrases.md) pairs everyday expressions with Roman spellings, context and source keys.
 - [The evidence notes](references/evidence.md) link to sources, including local writing, market interviews, community discussions and studies of spoken Pashto.
 - [The skill instructions](SKILL.md) cover pronunciation, code-switching, grammar and tone.
 
