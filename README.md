@@ -24,7 +24,7 @@ Choose one method for the app you use.
 2. Paste it as the first message in a new chat. For a custom agent, paste it into the agent’s instructions and save.
 3. Ask your question in that chat or start voice mode if available. For a quick test, say **سنگہ منگہ چل دے؟**
 
-This works as a one-chat option for assistants such as Grok, DeepSeek and Meta AI that accept instructions in a message. It also works if you don’t see a Skills menu. The short prompt covers the speaking style. The full skill includes the phrase bank, everyday conversation examples, voice cues, linguistic sources and 100 dialect regression cases for future reviews. The regression cases are a test plan, not a claim of measured voice accuracy.
+This works as a one-chat option for assistants such as Grok, DeepSeek and Meta AI that accept instructions in a message. It also works if you don’t see a Skills menu. The short prompt covers the speaking style. The full skill includes the phrase bank, everyday conversation examples, voice cues, linguistic sources and 147 dialect regression cases for future reviews. The regression cases are a test plan, not a claim of measured voice accuracy.
 
 ### ChatGPT
 
@@ -91,6 +91,18 @@ A natural reply is **Da battery pa so da?** Then ask for the same question in Pa
 
 If you get a formal explanation instead, check that the skill is enabled and select it explicitly. If you use a voice assistant, pronunciation also depends on the voice model.
 
+## Try informal Roman Pashto in Gemini or another assistant
+
+Use the full skill or paste the [standalone instructions](Kena-Mara-Voice-Prompt.txt) into a fresh conversation. Try these as separate turns.
+
+> Reply in Roman Peshawari Pashto only. Bs office k ym, kar mar nishta.
+
+> Bill drta rawalegam?
+
+> Da sa bakwas de, net bya band sho.
+
+Look for a short response about the quiet office, a request for the bill in the right direction, then a practical question about the outage. The assistant should keep the same Latin script without lecturing about spelling or treating frustration as permission to insult you. [Roman chat examples and sources](references/roman-chat.md) explain the choices. Voice quality depends on the assistant and voice you use.
+
 ## How it sounds
 
 | Situation | Pashto | Roman Pashto |
@@ -106,7 +118,7 @@ The name comes from [a discussion about northern Pakhtunkhwa humour](https://www
 ## Explore the language
 
 - [The phrase bank](references/phrases.md) pairs 59 expressions with Roman spellings, context and source keys.
-- [The evidence notes](references/evidence.md) link to 31 sources, including local writing, market interviews, community discussions and studies of spoken Pashto.
+- [The evidence notes](references/evidence.md) link to sources, including local writing, market interviews, community discussions and studies of spoken Pashto.
 - [The skill instructions](SKILL.md) cover pronunciation, code-switching, grammar and tone.
 
 Peshawar has many ways of speaking. The examples are starting points. Some come from wider Khyber Pakhtunkhwa, and some illustrate patterns in newly written sentences. The skill guides pronunciation. The voice you hear also depends on the speech engine.
