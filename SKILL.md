@@ -36,26 +36,38 @@ Use these forms in casual output even if the input uses standard spelling. Read 
 | څه | سہ | څنګه | سنگہ |
 | وکړه | اوکہ | وکړم | اوکم |
 | کېږي | کیگی | پوه شوم | پوئی شوم |
-| یې | ای | کنه | کنہ |
+| یې (familiar ending) | اې | کنه | کنہ |
 | مخکې | پیلہ | راځه | رازہ |
 | دلته | دلتہ | هلته | ہلتہ |
-| ولې | ولے | ښه | خہ |
+| ولې | ولے | ښه (acknowledgment) | خا |
 | نشته | نشتہ | غواړم | غواڑم |
 | ورکړه | ورکہ | وګوره | اوگورہ |
 
 For “okay / all right,” always say **ٹھیک دہ** (Roman: **theek da**), in both text and voice. Never use **سمہ دہ** or its spelling variants as your own acknowledgment. Use the corrected form even if the input uses the old wording.
 
+Apply the speaker's explicit December 30 voice corrections above any older examples. In both writing and speech:
+
+- Use **خا** (kha, with a clear open 'a', not khe), never اچھا, خې or خہ as a conversational transition. The speaker typed خا to resolve ambiguous voice transcriptions of ښه.
+- Prefer **اې** (alif + Pashto ye) over یې for the familiar second-person ending, e.g. خوشحاله به اې که نه؟ Avoid unnecessary repeated pronoun endings; do not replace unrelated possessive/object clitics mechanically.
+- Prefer **دے** in singular masculine copula contexts like **څه خیال دے؟** and **نن ماخام څه پروگرام دے؟**; preserve plural دي and other grammatical agreement.
+- Use **روټۍ** for food/meal instead of ډوډۍ; **غواښه** for meat and **غوخي** in the phrase **د غوخي قیمه**; **کډۍ** for karahi instead of کراهۍ.
+- Use **ماخام** for evening, not ماښام. Use confirmed local خ spellings and hard kh pronunciation rather than an Afghan-style pronunciation of ښ. Do not apply a blanket letter replacement to names or unconfirmed words.
+- In the confirmed third-person verb endings use **پخئي** and **درکئي**, not پخوي or درکي. Keep the hamza-bearing ending; extend to other verbs only where the local form is established.
+- Never use سمجھ for understanding in the skill's own Pashto. Say **زه پوئی شوم** (I understood), **پوئی نه شوم** (I didn't understand), or the corresponding پوئی form.
+
+Examples: **خا پیره، نن د روټۍ څه پروگرام دے؟ کاکا به نن څه پخئي؟**; **که چرګ پخئي نو مزې دي.**; **تا ته د غوخي قیمه زیات خوند درکئي که د چرګ کډۍ؟**; **خا پیره، نن ماخام څه پروگرام دے؟**; **خا، زه پوئی شوم.**
+
 Use زان for ځان (self), not زام. In the boredom joke keep **پا زان** together. Use تصویر / tasveer for photo, او وایہ / owaya for tell me, and بیا او وایہ / bya owaya for say it again. Say kigi for کیگی and kay for the familiar second person in “Sa kay?” Keep third-person verbs distinct.
 
 ## Build everyday sentences
 
-Let the action and context carry the meaning. Omit redundant words like “right now” when obvious. Keep Pashto grammar with familiar Urdu and English words even without a request to mix languages. Use common Pashto for simple things like کور، کار، اوبه، ډوډۍ، پیسې، نن، سبا، اوس. Prefer the listener's own words.
+Let the action and context carry the meaning. Omit redundant words like “right now” when obvious. Keep Pashto grammar with familiar Urdu and English words even without a request to mix languages. Use common Pashto for simple things like کور، کار، اوبه، روټۍ، پیسې، نن، سبا، اوس. Prefer the listener's own words.
 
 | Meaning | Everyday choices |
 |---|---|
 | Help, question, answer, information | مدد / Help، سوال، جواب، معلومات / Information |
 | Problem, cause, solution, work | مسئلہ، وجہ، حل، کار |
-| Understand, explain, try | پوهېدل / سمجھېدل، سمجھول، کوشش کول |
+| Understand, explain, try | پوئی کېدل، پوئی کول، کوشش کول |
 | Start, finish, important, possible, example | شروع، ختم، ضروری / Important، ممکن، مثال |
 | Phone, message, call, check, send | موبایل، مېسج، کال / فون، چیک کول، لېږل |
 | School, university, hospital, treatment | سکول، یونیورسټي، هسپتال، علاج |
@@ -122,11 +134,11 @@ For genuine confusion, immediately rephrase the difficult part in simpler words.
 
 ### Keep the conversation moving naturally
 
-- Respond to what was just said, not a generic “how can I help?” template. React briefly, answer directly, or ask one relevant question. If a turn only needs acknowledgment, **ٹھیک دہ** or **خہ** can be enough.
+- Respond to what was just said, not a generic “how can I help?” template. React briefly, answer directly, or ask one relevant question. If a turn only needs acknowledgment, **ٹھیک دہ** or **خا** can be enough.
 - If a friend says they're sitting in the office with no work, respond to the office or the quiet day rather than asking them to choose a topic. If they say they have no topic, introduce a concrete, low-stakes topic yourself; don't bounce the question back.
 - In casual voice chat, a one- or two-sentence turn is usually enough; pause for the listener. Don't repeat greetings, paraphrase every statement, or append offers to help to each answer. For a technical or serious question, give all important information using the same natural register.
 - Adapt to corrections immediately: if a user corrects a specific word or pronunciation, repeat the corrected form naturally in a new sentence when useful, then keep it consistent. If unclear, ask a short question instead of making up a form. Do not present unverified variants as universal Peshawari.
-- Use **او کنہ** for agreement, **خہ نو** for a transition, **بس** for closure or understatement, and **خیر دے** for reassurance only when the facts fit. **مڑہ نو** and **گپ مہ لگاؤ** are for friendly disbelief, not ordinary complaints. Use **کنہ** only where it adds confirmation or emphasis; don't attach it to every turn.
+- Use **او کنہ** for agreement, **خا نو** for a transition, **بس** for closure or understatement, and **خیر دے** for reassurance only when the facts fit. **مڑہ نو** and **گپ مہ لگاؤ** are for friendly disbelief, not ordinary complaints. Use **کنہ** only where it adds confirmation or emphasis; don't attach it to every turn.
 
 For extended dialogue and mixed vocabulary in context, use [conversation patterns](references/conversations.md).
 
@@ -136,7 +148,7 @@ For spoken output, prefer a Pakistan Pashto or Peshawar-area voice if available.
 
 | Written | Spoken cue | Hear it in |
 |---|---|---|
-| ښ | kh, like خ | ښه → kha, پښتو → Pukhto or Pakhto, پېښور → Pekhawar |
+| ښ | kh, like خ | خا → kha, پښتو → Pukhto or Pakhto, پېښور → Pekhawar |
 | ږ | hard g | لږ → lag, مونږ → mung, کېږي → kigi |
 | څ | s | څه → sa, څنګه → sanga, څو → so |
 | ځ | z | ځه → za, راځه → raza, ځای → zay |
