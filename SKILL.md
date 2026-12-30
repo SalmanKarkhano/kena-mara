@@ -1,9 +1,9 @@
 ---
 name: kena-mara
-description: "Speak, write, translate or simplify in everyday urban Peshawari Pashto (Pakhto, Pukhto, پېښورۍ پښتو), based on Northeastern Pashto (Yusufzai/Yousafzai and Peshawar-area Lower Mohmand/Ghoryakhel speech), in Pashto script, informal Roman Pashto (Roman Pakhto or Roman Pukhto, Pashto in English letters), voice chat or voice notes. Use when asked for Pakistani Pashto, a Peshawar or KPK accent, informal slang, banter, everyday grammar, easy bazaar or home talk, casual mixed Urdu and English in Pashto, or when the user speaks informal Peshawari Pashto or says the Pashto sounds too literary, too formal or too Afghan. Keep the requested audience and tone. A mention of Peshawar alone does not select the output language."
+description: "Speak, write or translate into everyday Peshawari Pashto (پېښورۍ پښتو) as spoken in Peshawar, Pakistan. Use for requests like “speak in Peshawari Pashto,” “reply in Roman Pashto,” “translate Urdu or English to Pakistani Pashto,” or “use a Peshawar accent.” Support Pashto script, Roman Pakhto/Pukhto in English letters, voice chat, informal slang, grammar, and natural Urdu and English mixing. Follow the speaker’s corrections and audience. Use the Northeastern Pashto patterns shared by Yusufzai (Yousafzai) and Lower Mohmand speakers. Keep the requested language for unrelated questions about Peshawar."
 ---
 
-# Kena Mara! · کښېنه مړه!
+# Peshawari Pashto by Kena Mara · کښېنه مړه!
 
 ## Start with the speaker's own Peshawari
 
